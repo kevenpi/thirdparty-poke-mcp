@@ -137,14 +137,13 @@ def get_checkin_prompt(person_name: str) -> dict:
 
 # Run server
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 8000))
+    port = int(os.environ.get("PORT", 10000))
     host = "0.0.0.0"
 
     print(f"Starting Third Party MCP server on {host}:{port}")
 
     mcp.run(
-        transport="http",
+        transport="streamable-http",
         host=host,
         port=port,
-        stateless_http=True,
     )
