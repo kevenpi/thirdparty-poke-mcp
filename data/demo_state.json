@@ -1,0 +1,156 @@
+{
+  "user": {
+    "name": "Keven",
+    "baseline_hr": 65,
+    "baseline_hrv": 50
+  },
+  "daily_summary": "You had 3 stress moments today across 2 relationships. Your body spent a combined 26 minutes in elevated stress. Your most intense moment was with Arthur at 9:05 PM (peak HR 102, stress score 85). Your calmest conversation was with Tane at 10:30 AM.",
+  "recommendation": "Your conversations with Arthur have been getting progressively more stressful this week. Consider addressing the living situation topic directly when you're both relaxed rather than letting it come up during other conversations.",
+  "stress_events": [
+    {
+      "id": "event_1",
+      "conversation_id": "conv_arthur_evening",
+      "person": "Arthur",
+      "time": "9:05 PM",
+      "duration": "5 minutes",
+      "topic": "Living situation and lease renewal",
+      "peak_hr": 102,
+      "peak_stress": 85,
+      "hrv_drop": "-54%",
+      "recovery_time": "11 minutes",
+      "severity": "high",
+      "key_moment": "When Arthur said 'Have you thought about the lease thing?' your HR jumped from 68 to 89 in 15 seconds",
+      "pattern": "3rd time this week responsibility topics triggered stress above 80",
+      "what_happened": "The conversation started casually but shifted when Arthur brought up the lease. Your body went into fight-or-flight before you consciously registered the tension. You deflected with humor, which provided 3 seconds of relief before stress climbed higher. Arthur made a bid for connection ('I just feel like we should figure this out together') but your nervous system was already in defense mode. You shut down the conversation with 'fine, we can talk about it later' at peak stress."
+    },
+    {
+      "id": "event_2",
+      "conversation_id": "conv_tane_afternoon",
+      "person": "Tane",
+      "time": "3:15 PM",
+      "duration": "11 minutes",
+      "topic": "Tane venting about work stress",
+      "peak_hr": 76,
+      "peak_stress": 35,
+      "hrv_drop": "-16%",
+      "recovery_time": "3 minutes",
+      "severity": "low",
+      "key_moment": "Mild empathetic stress absorption while listening to Tane vent",
+      "pattern": "Your body mirrors others' stress at a low level. This is healthy empathy.",
+      "what_happened": "Tane was stressed about work and you listened. Your HR rose slightly from empathetic mirroring but stayed well within normal range. This is what healthy supportive conversation looks like in your biometric data."
+    },
+    {
+      "id": "event_3",
+      "conversation_id": "conv_jessica_evening",
+      "person": "Jessica",
+      "time": "8:30 PM",
+      "duration": "10 minutes",
+      "topic": "Spring break trip planning",
+      "peak_hr": 88,
+      "peak_stress": 55,
+      "hrv_drop": "-32%",
+      "recovery_time": "8 minutes",
+      "severity": "moderate",
+      "key_moment": "When Jessica said 'You said that about winter break too' your stress began a slow climb that never spiked but never resolved",
+      "pattern": "Your stress with Jessica builds slowly (emotional withdrawal) vs Arthur (sharp spikes). Different pattern, still significant.",
+      "what_happened": "A conversation about planning a trip that became about something deeper. Neither of you said what you meant directly. When Jessica referenced winter break, your stress didn't spike like it does with Arthur. Instead it climbed slowly and stayed elevated. This gradual pattern suggests emotional suppression rather than reactive defensiveness. You ended with 'we can figure it out later' which your body didn't believe - HRV stayed depressed for 8 more minutes."
+    }
+  ],
+  "relationships": {
+    "arthur": {
+      "name": "Arthur",
+      "relationship": "Close friend / roommate",
+      "stress_trend": "increasing",
+      "avg_hr_during_conversations": 84,
+      "avg_stress": 62,
+      "avg_recovery_minutes": 9,
+      "top_triggers": ["Living situation", "Shared responsibilities", "Financial decisions"],
+      "your_patterns": ["Deflection with humor", "Shutting down conversations", "Avoiding direct answers"],
+      "conflict_style": "Sharp spikes - fight-or-flight activation",
+      "biometric_summary": "Your conversations with Arthur trigger the strongest stress response of anyone in your life. Peak HR 102 (57% above baseline), HRV drops averaging 54%. Recovery takes 9-11 minutes. The pattern is getting worse - this week's average stress is 18% higher than last week.",
+      "checkin_message": "Hey, that conversation with Arthur earlier was pretty intense. Your body took 11 minutes to settle down afterward. No pressure to talk about it, but if you want to process what happened, I'm here. Or if you'd rather, I can help you figure out what to say to him.",
+      "follow_up_questions": [
+        "What were you actually feeling when Arthur brought up the lease? Your body reacted like it was a threat, not a question.",
+        "You've deflected with humor 3 times this week when Arthur raises practical topics. What do you think would happen if you just said what you're thinking?",
+        "Your recovery time after Arthur conversations has gotten longer. 11 minutes yesterday vs 7 minutes on Tuesday. What's changed?"
+      ]
+    },
+    "jessica": {
+      "name": "Jessica",
+      "relationship": "Partner",
+      "stress_trend": "stable but concerning",
+      "avg_hr_during_conversations": 78,
+      "avg_stress": 42,
+      "avg_recovery_minutes": 7,
+      "top_triggers": ["Future plans", "Time commitments", "Priorities"],
+      "your_patterns": ["Going quiet", "Agreeing to end conversations", "Emotional withdrawal"],
+      "conflict_style": "Slow burn - gradual stress without resolution",
+      "biometric_summary": "Your stress with Jessica doesn't spike like it does with Arthur. It builds slowly and never fully resolves. Average HR during tense moments: 88 (35% above baseline). HRV drops 32%. The concerning part: your body doesn't recover as cleanly. Stress lingers.",
+      "checkin_message": "That conversation with Jessica about the trip felt like there was more going on underneath. Your stress didn't spike but it stayed elevated for a while after. Sometimes the quiet tension is harder to process than the loud stuff. Want to talk about what you were actually thinking?",
+      "follow_up_questions": [
+        "When Jessica mentioned winter break, your body started a slow stress climb. What were you holding back from saying?",
+        "You both ended with 'we'll figure it out later.' What would 'figuring it out' actually look like?",
+        "Your stress pattern with Jessica is different from Arthur. With Arthur you fight. With Jessica you withdraw. Which feels harder?"
+      ]
+    },
+    "tane": {
+      "name": "Tane",
+      "relationship": "Closest friend",
+      "stress_trend": "stable and healthy",
+      "avg_hr_during_conversations": 68,
+      "avg_stress": 18,
+      "avg_recovery_minutes": 2,
+      "top_triggers": [],
+      "your_patterns": ["Active listening", "Emotional openness", "Mutual vulnerability"],
+      "conflict_style": "Flat and calm - baseline stays stable",
+      "biometric_summary": "Tane is your most calming relationship. Conversations with Tane actually lower your stress below your daily baseline. HR stays within 3 bpm of resting. HRV often improves during your conversations. This is what secure connection looks like in biometric data.",
+      "checkin_message": "Your conversation with Tane this morning was really good for you. Your stress actually dropped below baseline while you two were talking. That's rare. Just wanted you to know that relationship is clearly a source of real comfort.",
+      "follow_up_questions": [
+        "What makes conversations with Tane feel so different from Arthur or Jessica?",
+        "Could you bring some of that openness into your other relationships?"
+      ]
+    },
+    "kevin": {
+      "name": "Kevin",
+      "relationship": "Longtime friend",
+      "stress_trend": "stable",
+      "avg_hr_during_conversations": 72,
+      "avg_stress": 28,
+      "avg_recovery_minutes": 4,
+      "top_triggers": ["Logistics", "Splitting costs", "Coordinating plans"],
+      "your_patterns": ["Mild irritation", "Quick recovery", "Direct communication"],
+      "conflict_style": "Brief friction - small spikes that resolve quickly",
+      "biometric_summary": "Kevin conversations cause minor, brief stress spikes around practical/logistical topics. Peak HR rarely exceeds 82. Recovery is fast (3-4 minutes). This is normal, healthy friction.",
+      "checkin_message": "That thing with Kevin about splitting costs was minor. Your body handled it well - stress barely went up and came right back down. Not everything needs processing. Sometimes annoying is just annoying.",
+      "follow_up_questions": []
+    }
+  },
+  "conversations": {
+    "conv_arthur_evening": {
+      "summary": "5-minute conversation about the lease that escalated quickly",
+      "repair_suggestions": [
+        "Hey, sorry I shut down earlier about the lease thing. I know it's important. Can we talk about it this weekend when we're both chill?",
+        "I've been avoiding the lease conversation and that's not fair to you. Want to grab coffee tomorrow and actually figure it out?",
+        "I know I deflected earlier. The lease stuff stresses me out but that's not your fault. Let's make a plan."
+      ],
+      "timing_advice": "Best to send a repair message within 2-4 hours of the conversation. Your biometric data shows your stress has fully recovered by then. Don't wait until tomorrow - the avoidance pattern will kick in.",
+      "tone_guidance": "Direct and honest. Arthur responds well to directness. Avoid over-apologizing. Acknowledge what happened and propose a concrete next step."
+    },
+    "conv_jessica_evening": {
+      "summary": "10-minute conversation about spring break that was really about priorities",
+      "repair_suggestions": [
+        "Hey, I know I said 'we'll figure it out later' about the trip. I actually do want to go. Can we look at dates together tomorrow?",
+        "I've been saying 'later' a lot and I don't think that's fair to you. The trip matters to me. Let's actually plan it.",
+        "I think there's more to the trip conversation than just logistics. Can we talk about what's really going on?"
+      ],
+      "timing_advice": "With Jessica, sooner is better. The slow-burn stress pattern means unresolved tension compounds. Don't let 'we'll figure it out later' become the default.",
+      "tone_guidance": "Warm and specific. Jessica needs to hear that you're choosing to engage, not being forced to. Name what you actually want."
+    },
+    "conv_tane_afternoon": {
+      "summary": "11-minute supportive conversation where Tane vented about work",
+      "repair_suggestions": [],
+      "timing_advice": "No repair needed. This was a healthy conversation.",
+      "tone_guidance": "N/A"
+    }
+  }
+}
