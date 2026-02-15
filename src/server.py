@@ -15,7 +15,7 @@ from fastmcp import FastMCP
 mcp = FastMCP("Third Party - Relationship Intelligence")
 
 # Load demo data
-DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "demo_state.json")
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "demo_state.json")
 
 
 def load_data() -> dict:
